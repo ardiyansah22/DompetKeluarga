@@ -1,0 +1,8 @@
+{
+  "name": "Dompet Keluarga",
+  "short_name": "Dompet Keluarga",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a"
+}
